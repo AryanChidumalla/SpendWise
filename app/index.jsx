@@ -21,6 +21,8 @@ import {
 } from "@/constants/CategoryIcons";
 import { FlatList } from "react-native";
 import TransactionDetail from "./transactionDetails";
+import { Header } from "@/components/Header";
+import { TranscationTotal } from "./transactionTotal";
 // import { setParams } from "expo-router/build/global-state/routing";
 
 const HomePage = () => {
@@ -154,7 +156,7 @@ const HomePage = () => {
   return (
     <View style={styles.container}>
       {/* Profile Section */}
-      <View style={styles.profileContainer}>
+      {/* <View style={styles.profileContainer}>
         <Image
           source={require("../assets/images/profileIcon.png")}
           style={{ width: 36, height: 36 }}
@@ -162,10 +164,10 @@ const HomePage = () => {
         <Text style={[FontStyles.smallRegular, { color: Colors.black }]}>
           Welcome!
         </Text>
-      </View>
+      </View> */}
 
-      {/* Total Section */}
-      <View style={{ padding: 20 }}>
+      <Header />
+      {/* <View style={{ padding: 20 }}>
         <View style={styles.totalContainer}>
           <View>
             <Text style={[FontStyles.midRegular, { color: Colors.white }]}>
@@ -176,7 +178,6 @@ const HomePage = () => {
             </Text>
           </View>
 
-          {/* Income and Expense Section */}
           <View style={styles.incomeAndExpenseContainer}>
             <View style={styles.incomeItem}>
               <Text style={[FontStyles.smallRegular, { color: Colors.white }]}>
@@ -196,7 +197,8 @@ const HomePage = () => {
             </View>
           </View>
         </View>
-      </View>
+      </View> */}
+      <TranscationTotal />
 
       {/* Transaction Section */}
       <View style={styles.transactionHeader}>
@@ -272,7 +274,7 @@ const styles = StyleSheet.create({
     flex: 1,
     display: "flex",
     justifyContent: "flex-start",
-    backgroundColor: Colors.lightGray,
+    backgroundColor: Colors.white,
     paddingTop: 35,
   },
   profileContainer: {
